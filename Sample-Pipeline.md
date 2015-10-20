@@ -73,7 +73,7 @@ Below is a sample pipeline configuration including the most common annotators. T
     - cleaners.RemoveNestedLocations
     - cleaners.NormalizeWhitespace
     - cleaners.CleanDates
-    - cleaners.CleanPunctuations
+    - cleaners.CleanPunctuation
     - cleaners.AddTimeSpans
     - cleaners.CorefCapitalisationAndApostrophe
     - cleaners.CorefLocationCoordinate

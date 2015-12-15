@@ -11,6 +11,7 @@ Full documentation of all Baleen components is available in the Baleen Javadoc.
 * CorefCapitalisationAndApostrophe
 * CorefLocationCoordinate
 * CurrencyDetection
+* MergeAdjacent
 * MergeAdjacentQuantities
 * NormalizeWhitespace
 * RemoveLowConfidenceEntities
@@ -24,6 +25,7 @@ Full documentation of all Baleen components is available in the Baleen Javadoc.
 * File
 * Mongo
 * MongoRegex
+* MongoStemming
 
 # Grammatical
 

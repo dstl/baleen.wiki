@@ -5,10 +5,12 @@ Full documentation of all Baleen components is available in the Baleen Javadoc.
 # Collection Readers
 
 * FolderReader
+* LineReader
 * MongoReader
 
 # Content Extractors
 
+* CsvContentExtractor
 * TearlineContentExtractor
 * TikaContentExtractor
 * UimaContentExtractor

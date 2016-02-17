@@ -3,3 +3,5 @@ Below is a list of freely available text corpora, which may be useful for the de
 * Machine Understanding Conference (MUC) datasets: http://www-nlpir.nist.gov/related_projects/muc/muc_data/muc_data_index.html
 * Reuters-21578: http://www.daviddlewis.com/resources/testcollections/reuters21578/
 * VAST 2014 Challenge: http://vacommunity.org/VAST+Challenge+2014
+
+A larger list of corpora, along with a list of other NLP related tools, is available on Stanford University's website: http://www-nlp.stanford.edu/links/statnlp.html#Corpora

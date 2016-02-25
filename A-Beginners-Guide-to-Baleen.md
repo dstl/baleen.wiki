@@ -1,6 +1,3 @@
-<h1>A Beginners Guide to Baleen</h1>
-
-
 <h2>What is Baleen?</h2>
 
 <p>Baleen is a text processing engine for extracting metadata, entities and other information from
@@ -415,32 +412,20 @@ This will result in entities being added to the Mongo database with the followin
    ]
 </pre>
 <h2>Frequently Asked Questions</h2>
-<p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt;mso-list:l0 level1 lfo2;
-tab-stops:45.8pt 91.6pt 137.4pt 183.2pt 229.0pt 274.8pt 320.6pt 366.4pt 412.2pt 458.0pt 503.8pt 549.6pt ><![if !supportLists]><span
-style='font-family:Symbol;mso-fareast-font-family:Symbol;mso-bidi-font-family:
-Symbol;mso-fareast-language:EN-GB'><span style='mso-list:Ignore'>&middot;<span
-style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span></span><![endif]><b style='mso-bidi-font-weight:normal'><span
->I can&#8217;t submit a YAML pipeline via the
-REST API interface (Swagger)?</span></b><span ><br>
+<p><b>&middot;&#10;I can&#8217;t submit a YAML pipeline via the REST API interface (Swagger)?</b>
+<br>
 Unfortunately, Swagger &#8211; the REST API UI we use &#8211; doesn&#8217;t
 support submitting multi line strings and so this is not possible. However, you
 are able to submit the YAML pipeline directly to the REST endpoint and bypass
-Swagger.<o:p></o:p></span></p>
+Swagger.
+</p>
 
-<p class=MsoListParagraphCxSpLast style='text-indent:-18.0pt;mso-list:l0 level1 lfo2;
-tab-stops:45.8pt 91.6pt 137.4pt 183.2pt 229.0pt 274.8pt 320.6pt 366.4pt 412.2pt 458.0pt 503.8pt 549.6pt ><![if !supportLists]><span
-style='font-family:Symbol;mso-fareast-font-family:Symbol;mso-bidi-font-family:
-Symbol;mso-fareast-language:EN-GB'><span style='mso-list:Ignore'>&middot;<span
-style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span></span><![endif]><b style='mso-bidi-font-weight:normal'><span
->The <span class=SpellE>OpenNLP</span>
-annotators aren&#8217;t extracting anything?</span></b><span style='mso-fareast-language:
-EN-GB'><br>
-When using the <span class=SpellE>OpenNLP</span> annotators, make sure you are
-also including <span class=SpellE>language.OpenNLP</span> in the pipeline
-(see&nbsp;<span class=SpellE><a
+<p><b>&middot;&#10;The OpenNLP annotators aren&#8217;t extracting anything?</b>
+<br>
+When using the OpenNLP annotators, make sure you are
+also including language.OpenNLP in the pipeline
+(see&nbsp;<a
 href="../../../../wiki/index.php/Using_OpenNLP_with_Baleen"
-title="Using OpenNLP with Baleen"><span style='color:windowtext'>Using_OpenNLP_with_Baleen</span></a></span>).<o:p></o:p></span>
+title="Using OpenNLP with Baleen"><span style='color:windowtext'>Using_OpenNLP_with_Baleen</span></a>).
 </p>
 </div>

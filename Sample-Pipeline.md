@@ -1,4 +1,6 @@
-Below is a sample pipeline configuration including the most common annotators. This pipeline will read from a folder called _C:\baleen\data_, and output into a Mongo database and an Elasticsearch index. The configuration for these two persistance stores is included below, although the default parameters are used so this information is optional. It is assumed that the relevant OpenNLP models have been downloaded and placed in the _models_ directory.
+Below is a sample pipeline configuration including some of the most common annotators. This pipeline will read from a folder called _C:\baleen\data_, and output into a Mongo database and an Elasticsearch index. The configuration for these two persistance stores is included below, although the default parameters are used so this information is optional. It is assumed that the relevant OpenNLP models have been downloaded and placed in the _models_ directory.
+
+This pipeline should be considered a sample only, and it is strongly advised that pipelines are tailored to individual corpora to achieve the best results. This can be done either by manually creating a pipeline configuration, or using the Plankton tool that is built into Baleen.
 
     mongo:
       db: baleen
@@ -75,6 +77,7 @@ Below is a sample pipeline configuration including the most common annotators. T
     - cleaners.CleanDates
     - cleaners.CleanPunctuation
     - cleaners.AddTimeSpans
+    - cleaners.AddTitleToPerson
     - cleaners.CorefCapitalisationAndApostrophe
     - cleaners.CorefLocationCoordinate
     

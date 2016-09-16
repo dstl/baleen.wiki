@@ -22,7 +22,7 @@ This code demonstrates running Baleen from a Java application:
 	  }
     }
 
-When (or indeed if) the program terminates depends on the Collection Reader in the pipeline. If you have a fixed amount of input that you want to process - and you want the application to stop after reading it all - then you need to have a custom Collection Reader in your pipeline that signals when it has finished reading your data. Otherwise, the application will process all the data, and then block waiting for more.
+When (or indeed if) the program terminates depends on the Collection Reader in the pipeline. If you have a fixed amount of input that you want to process (and you want the application to stop after reading it all) then you need to have a custom Collection Reader in your pipeline that signals when it has finished. Otherwise, the application will process all the data, and then block waiting for more.
 
 The way to signal the end of processing is to override the `doHasNext()` method in your Collection Reader:
 

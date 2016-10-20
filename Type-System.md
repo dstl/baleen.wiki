@@ -3,7 +3,6 @@ Baleen uses the UIMA concept of a type system to categorize extracted entities. 
 * Buzzword
 * CommsIdentifier
 * DocumentReference
-* Facility
 * Frequency
 * Location
     * Coordinate

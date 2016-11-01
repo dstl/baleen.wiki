@@ -2,6 +2,8 @@ Below is a sample pipeline configuration including some of the most common annot
 
 This pipeline should be considered a sample only, and it is strongly advised that pipelines are tailored to individual corpora to achieve the best results. This can be done either by manually creating a pipeline configuration, or using the Plankton tool that is built into Baleen.
 
+This pipeline is written for Baleen 2.2.
+
     mongo:
       db: baleen
       host: localhost

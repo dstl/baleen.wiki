@@ -4,10 +4,10 @@
 
 Baleen 2.3.0 introduces some fairly large changes to the TypeSystem, in particular to the Temporal aspects. The following classes have been replaced with a new `Temporal` type:
 
-* DateTime
-* DateType
-* Time
-* TimeSpan
+* `DateTime`
+* `DateType`
+* `Time`
+* `TimeSpan`
 
 This will affect both the outputs of Baleen (and may impact on downstream tools that use Baleen), as well as the required configuration. The following annotators will need removing from existing configurations and replacing with new annotators.
 

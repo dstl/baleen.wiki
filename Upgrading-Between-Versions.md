@@ -11,7 +11,13 @@ Baleen 2.3.0 introduces some fairly large changes to the TypeSystem, in particul
 
 This will affect both the outputs of Baleen (and may impact on downstream tools that use Baleen), as well as the required configuration. The following annotators will need removing from existing configurations and replacing with new annotators.
 
-* _TODO_
+* `cleaners.AddTimeSpans` - no longer required as temporal entities inherently support spans
+* `cleaners.CleanDates` - replace with `cleaners.CleanTemporal`
+* `cleaners.NormalizeDates` - replace with `cleaners.NormalizeTemporal`
+* `cleaners.NormalizeTimes` - replace with `cleaners.NormalizeTemporal`
+* `cleaners.RemoveNestedDateTimes` - no longer required as `cleaners.RemoveNestedEntites` will now work correctly with temporal entities
+
+Additionally, there are now some additional annotators that improve extraction of temporal entities - see the list of new annotators below.
 
 The `Temporal` type has the following properties:
 
@@ -27,19 +33,21 @@ In addition, a new `Weapon` type has been added to the type system.
 
 In addition to the changes detailed above, the following components have been removed:
 
-* `consumers.LegacyMongo`
+* `LegacyMongo` (Consumer)
 
 ## New and improved components
 
 The following components have now been added to the standard Baleen build, and you may wish to include these in your configuration. For more information, view the relevant Javadoc.
 
+* `ActiveMQReader` (Collection Reader) - read documents from an [ActiveMQ](http://activemq.apache.org/) topic
+* `ActiveMQ` (Consumer) - publish outputs onto an ActiveMQ topic
 * `cleaners.AddGenderToPerson` - add gender information to Person entities
-* `cleaners.AddSourceToMetadata` - add source information to the document as a Metadata annotation
 * `cleaners.EntityInitials` - identify initials following an entity and associate these initials with the entity (including other occurrences)
 * `cleaners.SplitBrackets` - identify entities that include brackets and split the brackets into a separate coreferenced entity
-* `collectionreaders.ActiveMQReader` - read documents from an [ActiveMQ](http://activemq.apache.org/) topic
-* `consumers.ActiveMQ` - publish outputs onto an ActiveMQ topic
+* `misc.AddSourceToMetadata` - add source information to the document as a Metadata annotation
+* `regex.RelativeDate` - identify temporal entities such as '_last Thursday_', and resolve them where possible
+* `regex.UnqualifiedDate` - identify incomplete dates that can't be explicitly resolved (e.g. 2nd February)
 
 The following components have been improved, and may now have additional functionality that you wish to use.
 * All gazetteers now support the subtype parameter, allowing you to assign subtype information to any entity from a gazetteer
-* `consumers.MoveSource` - source files can now optionally be moved to folders based on the document type
+* `MoveSource` (Consumer) - source files can now optionally be moved to folders based on the document type

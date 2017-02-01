@@ -23,6 +23,12 @@ The `Temporal` type has the following properties:
 
 In addition, a new `Weapon` type has been added to the type system.
 
+## Removed components
+
+In addition to the changes detailed above, the following components have been removed:
+
+* `consumers.LegacyMongo`
+
 ## New and improved components
 
 The following components have now been added to the standard Baleen build, and you may wish to include these in your configuration. For more information, view the relevant Javadoc.

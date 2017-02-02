@@ -2,7 +2,7 @@ Below is a sample pipeline configuration including some of the most common annot
 
 This pipeline should be considered a sample only, and it is strongly advised that pipelines are tailored to individual corpora to achieve the best results. This can be done either by manually creating a pipeline configuration, or using the Plankton tool that is built into Baleen.
 
-This pipeline is written for Baleen 2.2.
+This pipeline is written for Baleen 2.3.
 
     mongo:
       db: baleen
@@ -51,10 +51,12 @@ This pipeline is written for Baleen 2.2.
     - regex.Nationality
     - regex.Osgb
     - regex.Postcode
+    - regex.RelativeDate
     - regex.TaskForce
     - regex.Telephone
     - regex.Time
     - regex.TimeQuantity
+    - regex.UnqualifiedDate
     - regex.Url
     - regex.Volume
     - regex.Weight
@@ -71,14 +73,15 @@ This pipeline is written for Baleen 2.2.
     - grammatical.NPTitleEntity
     - grammatical.QuantityNPEntity
     - grammatical.TOLocationEntity
+    - cleaners.EntityInitials
+    - cleaners.SplitBrackets
     - cleaners.RemoveLowConfidenceEntities
-    - cleaners.RemoveNestedDateTimes
     - cleaners.RemoveNestedEntities
     - cleaners.RemoveNestedLocations
     - cleaners.NormalizeWhitespace
-    - cleaners.CleanDates
     - cleaners.CleanPunctuation
-    - cleaners.AddTimeSpans
+    - cleaners.CleanTemporal
+    - cleaners.AddGenderToPerson
     - cleaners.AddTitleToPerson
     - cleaners.CorefCapitalisationAndApostrophe
     - cleaners.CorefLocationCoordinate

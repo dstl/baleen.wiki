@@ -9,7 +9,7 @@ Download the required models and copy them in to a "models" directory in the sam
     annotators:
       - language.OpenNLP
       - class: stats.OpenNLP
-        models/en-ner-person.bin
+        model: models/en-ner-person.bin
         type: Person
 
 To run baleen using OpenNLP the allocated heap for the JVM may need to be increased. For example:

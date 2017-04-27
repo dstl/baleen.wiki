@@ -46,26 +46,32 @@ Pipelines are also configured via YAML files, which can be specified at start up
 Pipeline configuration files are split into sections describing each of the UIMA analysis engine types (e.g. collection readers, annotators and CAS consumers), as well as a section for global variables. The format is described in more detail in the JavaDoc, on the page for `uk.gov.dstl.baleen.core.pipelines.PipelineBuilder`, and an example is given below:
 
 <pre>
-mongo:
-  host: example.com
-  db: baleen_example
-
 collectionreader:
   class: FolderReader
   folders:
-   - documents
-   - reports
+   - data
 
 annotators:
-  - class: regex.Email
+  - regex.Email
+  - regex.Url
   - class: regex.Mgrs
-  - class: gazetteer.Mongo
-    collection: people
-    type: Person
+    ignoreDates: true
 
 consumers:
-  - class: Mongo
-    entities: output
+  - Mongo
 </pre>
 
 Pipelines that are specified in the `config.yml` are automatically started when Baleen starts, but pipelines created through the REST API need to be explicitly started through the REST API. Once running, a pipeline will continue to run until it is stopped by the user; it will continually poll the collection reader for new documents. So once the above example pipeline is running, documents can be processed through it at any time by placing them in a folder being watched by the FolderReader.
+
+# Running the Example
+
+To run the above example, use the following command (if you already have Baleen running from earlier, you will need to stop it running by pressing Ctrl+C in the terminal):
+
+    java -jar baleen-2.x.0.jar config.yml
+
+This will process any documents in the data folder (relative to your current working directory) and output into a Mongo database. You will need to have a local copy of Mongo running on port 27017 (this is the default), and there is plenty of information on how to do that available online.
+
+To look at the entities it's found, use the following commands in Mongo
+
+    use baleen
+    db.entities.find().pretty()

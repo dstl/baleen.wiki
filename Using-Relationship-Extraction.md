@@ -1,72 +1,111 @@
-The v2.2 release of Baleen introduced some relationship extraction capabilities. A number of these require training and configuration before use, and this page will take you through doing that. This information will eventually appear as a guide in the Baleen documentation as well, although much of this information is already captured on the Javadoc.
+As of Baleen v2.2, support for some relationship extraction has been added with a new set of annotators. This page will take you through configuring and using some of these annotators. This guide covers the use of the following relationship annotators:
 
-This documentation applies to the following relationship annotators:
-* SimpleInteraction
-* UbmreConstituent
-* UbmreDependency
+* `relations.SimpleInteraction`
+* `relations.UbmreConstituent`
+* `relations.UbmreDependency`
 
-## Approach
+For full details of these annotators, and other relationship annotators not covered here, you should refer to the Javadoc. This guide is intended to get you started, but will not cover the intricacies of each annotator.
 
-The general approach is as follows:
+# Training
 
-1. Perform entity extraction on a small subset of your data (i.e. a training set), and then run pattern extraction on that subset, saving the outputs into Mongo.
+The annotators covered by this guide require some training prior to use. This should be performed on a representative training set of you data, that can be expected to include examples of all the relationships you would like to extract.
 
-2. Run the IdentifyInteractions job, which will produce a CSV of interactions between entities. The CSV should be checked after this stage and any unwanted or spurious interactions removed.
+## Stage 1: Extraction of Patterns
 
-3. Run the EnhanceInteractions job, which will take the CSV from the previous stage and enhance it using WordNet to identify synonyms. Again, the CSV should be checked after this stage and any unwanted or spurious enhancements removed.
+The first stage is to identify "patterns" within your training set, where a pattern is the text pattern between two annotations (in this case entities) which has been processed to be more meaningful than simply the covered text between them.
 
-4. Run the UploadInteractionsToMongo job, which will upload the CSV into Mongo for use by relationship extractors/
+To do this, we need to first perform entity extraction on your data (ideally using the same annotators as you intend to use on the actual data). We then run a special pattern annotator and consumer to save these patterns to a Mongo database.
 
-5. Run your pipeline with entity extraction over your full dataset. At the end of the pipeline (after cleaning of entities and coreferencing), you should:
-  1. Run a MongoGazetteer annotator to identify Interactions
-  2. Run the RemoveInteractionInEntities and the AssignTypeToInteraction annotators
-  3. Run your relationship annotator
+### 1_pattern_extraction.yml
 
-Example configuration files are shown below.
+<pre>
+collectionreader:
+  # Read in your training data here
+ 
+annotators:
+  # Perform your usual entity extraction here 
+  ...
+  
+  # Pattern Extraction
+  - patterns.PatternExtractor
+ 
+consumers:
+  # Save patterns to Mongo
+  - MongoPatternSaver
+</pre>
 
-### 1_extract_patterns.yml
-    collectionreader:
-    # Read in your training data set
+## Stage 2: Identification of Interactions
 
-    annotators:
-      # Entity Extraction Here
-      - patterns.PatternExtractor
+Now that we have patterns extracted from our training set, we need to convert them to "interactions". An Interaction is a word that acts as a relationship in a sentence, for instance "saw" in the sentence "John saw the car.".
 
-    consumers:
-      - MongoPatternSaver
+This is done using a Baleen job, which reads in our Patterns from Mongo and converts them into a CSV file. This CSV should be manually checked after it has been created to remove any unwanted or spurious interactions.
 
-### 2_identify_interactions.yml
-    tasks:
-      - class: interactions.IdentifyInteractions
-        filename: output/interactions.csv
+### 2_interaction_identification.yml
 
-    # Check and amend interactions.csv after running this job
+<pre>
+tasks:
+- class: interactions.IdentifyInteractions
+  filename: output/interactions.csv
+</pre>
 
-### 3_enhance_interactions.yml
-    tasks:
-      - class: interactions.EnhanceInteractions
-        input: output/interactions.csv
-        output: output/interactions-enhanced.csv
+## Stage 3: Enhancement of Interactions
 
-    # Check and amend interactions-enhanced.csv after running this job
+Following the identification (and manual checking) of interactions, we can optionally run a job to enhance these interactions. This includes complementing the extracted interactions with synonyms. Again, the output CSV file should be manually checked following this stage to remove any unwanted or spurious enhancements.
+
+### 3_interaction_enhancement.yml
+
+<pre>
+tasks:
+- class: interactions.EnhanceInteractions
+  input: output/interactions.csv
+  output: output/interactions-enhanced.csv
+</pre>
+
+## Stage 4: Upload Interactions to Mongo
+
+Finally for the training, we need to upload our CSV of enhanced interactions back to Mongo. This is done through a Baleen job.
 
 ### 4_upload_interactions.yml
-    tasks:
-      - class: interactions.UploadInteractionsToMongo
-        input: output/interactions-enhanced.csv
+
+<pre>
+tasks:
+- class: interactions.UploadInteractionsToMongo
+  input: output/interactions-enhanced.csv
+</pre>
+
+# Extraction
+Once we have completed the training stages, we are able to perform relationship extraction on our full data set. Potentially, the same trained data could be used for a variety of different data sets, but it is recommended that training is performed for each different data set to achieve optimum performance.
+
+## Stage 5: Perform Relationship Extraction
+
+Relationship extraction is done with a few specific annotators, which would usually come at the end of the pipeline (after entity cleaners and coreference has been performed). The purpose of these annotators is to:
+
+1. Extract interactions in the document
+2. Clean up extracted interactions
+3. Perform relationship extraction based on the extracted interactions
 
 ### 5_process_documents.yml
-    collectionreader:
-    # Read in your data set
 
-    annotators:
-      # Entity Extraction Here
-      - class: gazetteer.MongoStemming
-        collection: interactions
-        type: Interaction
-      - interactions.RemoveInteractionInEntities
-      - interactions.AssignTypeToInteraction
-      - relations.UbmreDependency    # You can choose which relationship annotator to use here
+<pre>
+collectionreader:
+  # Read in your training data here
+ 
+annotators:
+  # Perform your usual entity extraction, cleaning and coreference here 
+  ...
+  
+  # Interaction Extraction
+  - class: gazetteer.MongoStemming
+    collection: interactions
+    type: Interaction
+    
+  # Clean Interactions
+  - interactions.RemoveInteractionInEntities
+  - interactions.AssignTypeToInteraction
+  
+  # Extract Relationships
+  - relations.UbmreDependency		# UbmreDependency is used here, but you could also use SimpleInteraction of UbmreConstituent
 
-    consumers:
-      # Save out your data
+consumers:
+  # Persist to your data store
+</pre>

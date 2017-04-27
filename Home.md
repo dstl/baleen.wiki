@@ -11,6 +11,7 @@ This wiki is intended as a central repository for information on the use and dev
 * [Getting Started](https://github.com/dstl/baleen/wiki/Getting-Started)
 * [Sample Pipeline](https://github.com/dstl/baleen/wiki/Sample-Pipeline)
 * [Configuring Logging](https://github.com/dstl/baleen/wiki/Configuring-Logging)
+* [Using Third Party Components](https://github.com/dstl/baleen/wiki/Using-Third-Party-Components)
 * [Ordering Annotators](https://github.com/dstl/baleen/wiki/Ordering-Annotators)
 * [Configuring History](https://github.com/dstl/baleen/wiki/Configuring-History)
 * [Configuring Jobs](https://github.com/dstl/baleen/wiki/Configuring-Jobs)

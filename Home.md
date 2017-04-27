@@ -16,7 +16,9 @@ This wiki is intended as a central repository for information on the use and dev
 * [Configuring History](https://github.com/dstl/baleen/wiki/Configuring-History)
 * [Configuring Jobs](https://github.com/dstl/baleen/wiki/Configuring-Jobs)
 * [Relationship Extraction](https://github.com/dstl/baleen/wiki/Using-Relationship-Extraction)
+* [Upgrading Between Versions](https://github.com/dstl/baleen/wiki/Upgrading-Between-Versions)
 * [Usage FAQs](https://github.com/dstl/baleen/wiki/Usage-FAQs)
+
 
 ## Development
 

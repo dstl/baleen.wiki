@@ -1,4 +1,4 @@
-SharedResources are instances of a class which is accessible across a pipeline. These can be used to implement shared state (such as with history), sharing complex or memory intensive data structures (such as gazetteers), or sharing access to remote resources.
+Shared resources are instances of a class which is accessible across a pipeline. These can be used to implement shared state (such as with history), sharing complex or memory intensive data structures (such as gazetteers), or sharing access to remote resources.
 
 Shared resources are derived from `BaleenResource` (which in turn derived from `Resource_ImplBase`). At a basic level, developers should subclass BaleenResource and then add the methods required for that resource.
 

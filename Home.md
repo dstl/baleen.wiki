@@ -8,11 +8,15 @@ This wiki is intended as a central repository for information on the use and dev
 
 ## Usage
 
+* [Sample Pipeline](https://github.com/dstl/baleen/wiki/Sample-Pipeline)
+* [Configuring History](https://github.com/dstl/baleen/wiki/Configuring-History)
+* [Relationship Extraction](https://github.com/dstl/baleen/wiki/Using-Relationship-Extraction)
 * [Usage FAQs](https://github.com/dstl/baleen/wiki/Usage-FAQs)
 
 ## Development
 
 * [Building Javadoc](https://github.com/dstl/baleen/wiki/Building-Javadoc)
+* [Future Direction](https://github.com/dstl/baleen/wiki/Future-Direction)
 
 ## Reference
 

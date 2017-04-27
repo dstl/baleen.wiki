@@ -33,3 +33,16 @@ jobs:
   - file: Example_Job.yml
     name: Example Job
 </pre>
+
+# Versions prior to Baleen 2.4
+
+Note that the format described above is correct as of Baleen 2.4. In previous versions, an additional `job` block was required in the Job YAML file, e.g.
+
+<pre>
+job:
+  schedule:
+    class: FixedDelay
+    period: 300
+  tasks:
+    - MongoStats
+</pre>

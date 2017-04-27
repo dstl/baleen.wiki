@@ -10,6 +10,7 @@ This wiki is intended as a central repository for information on the use and dev
 
 * [Getting Started](https://github.com/dstl/baleen/wiki/Getting-Started)
 * [Sample Pipeline](https://github.com/dstl/baleen/wiki/Sample-Pipeline)
+* [Configuring Logging](https://github.com/dstl/baleen/wiki/Configuring-Logging)
 * [Configuring History](https://github.com/dstl/baleen/wiki/Configuring-History)
 * [Configuring Jobs](https://github.com/dstl/baleen/wiki/Configuring-Jobs)
 * [Relationship Extraction](https://github.com/dstl/baleen/wiki/Using-Relationship-Extraction)
@@ -20,6 +21,7 @@ This wiki is intended as a central repository for information on the use and dev
 * [Adding a New Database](https://github.com/dstl/baleen/wiki/Adding-a-New-Database)
 * [Building Javadoc](https://github.com/dstl/baleen/wiki/Building-Javadoc)
 * [Future Direction](https://github.com/dstl/baleen/wiki/Future-Direction)
+* [Wishlist](https://github.com/dstl/baleen/wiki/Wishlist)
 
 ## Reference
 

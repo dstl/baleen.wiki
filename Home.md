@@ -23,6 +23,7 @@ This wiki is intended as a central repository for information on the use and dev
 * [Adding a New Database](https://github.com/dstl/baleen/wiki/Adding-a-New-Database)
 * [Building Javadoc](https://github.com/dstl/baleen/wiki/Building-Javadoc)
 * [Developing Collection Readers](https://github.com/dstl/baleen/wiki/Developing-Collection-Readers)
+* [Developing Shared Resources](https://github.com/dstl/baleen/wiki/Developing-Shared-Resources)
 * [Developing with Configuration Parameters](https://github.com/dstl/baleen/wiki/Developing-with-Configuration-Parameters)
 * [Future Direction](https://github.com/dstl/baleen/wiki/Future-Direction)
 * [Wishlist](https://github.com/dstl/baleen/wiki/Wishlist)

@@ -11,6 +11,8 @@ This code demonstrates running Baleen from a Java application:
 			BaleenPipeline pipeline = builder.createNewPipeline();
 			
 			pipeline.run();
+		}
+	
 	}
 
 The pipeline will continue running until `pipeline.destroy()` is called - note that you may need to do this from a different thread.

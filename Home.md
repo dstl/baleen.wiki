@@ -26,6 +26,7 @@ This wiki is intended as a central repository for information on the use and dev
 * [Building Javadoc](https://github.com/dstl/baleen/wiki/Building-Javadoc)
 * [Developing Annotators with Resources](https://github.com/dstl/baleen/wiki/Developing-Annotators-with-Resources)
 * [Developing Collection Readers](https://github.com/dstl/baleen/wiki/Developing-Collection-Readers)
+* [Developing Regex Annotators](https://github.com/dstl/baleen/wiki/Developing-Regex-Annotators)
 * [Developing Shared Resources](https://github.com/dstl/baleen/wiki/Developing-Shared-Resources)
 * [Developing with Configuration Parameters](https://github.com/dstl/baleen/wiki/Developing-with-Configuration-Parameters)
 * [Embedding Baleen](https://github.com/dstl/baleen/wiki/Embedding-Baleen)

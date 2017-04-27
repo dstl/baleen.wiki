@@ -7,7 +7,7 @@ Baleen is a text analytics framework, allowing for the extraction of information
 This wiki is intended as a central repository for information on the use and development of Baleen. As of Baleen 2.4, much of the in-built Baleen documentation has also transitioned to being hosted on this wiki, and users are encouraged to contribute and improve the documentation provided.
 
 ## Usage
-
+* [Getting Started](https://github.com/dstl/baleen/wiki/Getting-Started)
 * [Sample Pipeline](https://github.com/dstl/baleen/wiki/Sample-Pipeline)
 * [Configuring History](https://github.com/dstl/baleen/wiki/Configuring-History)
 * [Relationship Extraction](https://github.com/dstl/baleen/wiki/Using-Relationship-Extraction)

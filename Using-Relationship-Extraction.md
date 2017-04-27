@@ -36,27 +36,24 @@ Example configuration files are shown below.
       - MongoPatternSaver
 
 ### 2_identify_interactions.yml
-    job:
-      tasks:
-        - class: interactions.IdentifyInteractions
-          filename: output/interactions.csv
+    tasks:
+      - class: interactions.IdentifyInteractions
+        filename: output/interactions.csv
 
     # Check and amend interactions.csv after running this job
 
 ### 3_enhance_interactions.yml
-    job:
-      tasks:
-        - class: interactions.EnhanceInteractions
-          input: output/interactions.csv
-          output: output/interactions-enhanced.csv
+    tasks:
+      - class: interactions.EnhanceInteractions
+        input: output/interactions.csv
+        output: output/interactions-enhanced.csv
 
     # Check and amend interactions-enhanced.csv after running this job
 
 ### 4_upload_interactions.yml
-    job:
-      tasks:
-        - class: interactions.UploadInteractionsToMongo
-          input: output/interactions-enhanced.csv
+    tasks:
+      - class: interactions.UploadInteractionsToMongo
+        input: output/interactions-enhanced.csv
 
 ### 5_process_documents.yml
     collectionreader:

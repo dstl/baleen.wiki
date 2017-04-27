@@ -25,6 +25,7 @@ This wiki is intended as a central repository for information on the use and dev
 * [Developing Collection Readers](https://github.com/dstl/baleen/wiki/Developing-Collection-Readers)
 * [Developing Shared Resources](https://github.com/dstl/baleen/wiki/Developing-Shared-Resources)
 * [Developing with Configuration Parameters](https://github.com/dstl/baleen/wiki/Developing-with-Configuration-Parameters)
+* [Embedding Baleen](https://github.com/dstl/baleen/wiki/Embedding-Baleen)
 * [Future Direction](https://github.com/dstl/baleen/wiki/Future-Direction)
 * [Wishlist](https://github.com/dstl/baleen/wiki/Wishlist)
 

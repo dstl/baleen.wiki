@@ -48,14 +48,14 @@ A field can be marked as required by settings required=”true” (or simply add
 
 Fields may have a default value, set using defaultValue=”value”. This is useful in cases where the author is liable to omit the value, but it can be safely provided.
 
-A more powerful feature for focused extraction is provided by attaching regular expression to a fields, using regex="[^|]*(?=\s)". This allows fields to extract only part of the data within the structural element (table cell) in which they are contained. Care needs to be taken in escaping the regex, which should be treated as if it were in HTML, e.g. use &gt; for >. 
+A more powerful feature for focused extraction is provided by attaching regular expression to a fields, using regex="[^|]*(?=\s)". This allows fields to extract only part of the data within the structural element (table cell) in which they are contained. Care needs to be taken in escaping the regex, which should be treated as if it were in HTML, e.g. use &amp;gt; for >. 
 
-Fields can also repeat, so multiple instances of the field occur in the record. This can be used to take all the items in a list, or all the paragraphs in a table cell. This replicates some functionality of repeating records but in some cases it is more appropriate to repeat the field within the record. To indicate a field can repeat add repeat=”true” (or simply repeat) to the field.
+Fields can also repeat, so multiple instances of the field occur in the record. This can be used to take all the items in a list, or all the paragraphs in a table cell. This replicates some functionality of repeating records but in some cases it is more appropriate to repeat the field within the record. To indicate a field can repeat add repeat="true" (or simply repeat) to the field.
 
 Some example field markup:
 
     <<field:name>>
-    <<field:ip regex=”\d{1,3}\.\d{1,3}\.\d{1,3}\.\d{1,3}” >>
+    <<field:ip regex="\d{1,3}\.\d{1,3}\.\d{1,3}\.\d{1,3}" >>
     <<field:name defaultValue=”Joe Bloggs” >>
     <<field:rank required >>
 

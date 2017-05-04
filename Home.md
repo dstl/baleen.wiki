@@ -41,6 +41,8 @@ This wiki is intended as a central repository for information on the use and dev
 * [List of Schedules](https://github.com/dstl/baleen/wiki/Schedules)
 * [List of Tasks](https://github.com/dstl/baleen/wiki/Tasks)
 * [Type System](https://github.com/dstl/baleen/wiki/Type-System)
+* What's New
+  * [Baleen 2.4.0](https://github.com/dstl/baleen/wiki/What's-New-in-Baleen-2.4.0)
 
 ## Resources
 

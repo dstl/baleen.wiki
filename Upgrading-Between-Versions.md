@@ -1,3 +1,30 @@
+# Upgrading 2.3.0 to 2.4.0
+
+For a full list of changes in Baleen 2.4.0, see [What's New in Baleen 2.4.0](https://github.com/dstl/baleen/wiki/What's-New-in-Baleen-2.4.0).
+
+## Pipeline Ordering
+
+As of Baleen 2.4.0, annotators and consumers in a pipeline will (by default) attempt to self-order. This removes the requirement for pipeline developers to have such an in depth knowledge of the various annotators, but may not perform as well as an expert configured pipeline.
+
+You can disable this feature by adding the following to the pipeline configuration:
+
+    orderer: uk.gov.dstl.baleen.core.pipelines.orderers.NoOpOrderer
+
+## Changes to Jobs
+
+Job configuration files no longer require the top level `job` block. So what was previously:
+
+    job:
+      schedule: Once
+      tasks:
+      - MongoStats
+
+Should now be written as:
+
+    schedule: Once
+    tasks:
+    - MongoStats
+
 # Upgrading 2.2.0 to 2.3.0
 
 ## Changes to Type System

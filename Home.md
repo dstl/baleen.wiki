@@ -17,6 +17,7 @@ This wiki is intended as a central repository for information on the use and dev
 * [Sample Pipeline](https://github.com/dstl/baleen/wiki/Sample-Pipeline)
 * [Upgrading Between Versions](https://github.com/dstl/baleen/wiki/Upgrading-Between-Versions)
 * [Usage FAQs](https://github.com/dstl/baleen/wiki/Usage-FAQs)
+* [Using Templates](https://github.com/dstl/baleen/wiki/Using-Templates)
 * [Using Third Party Components](https://github.com/dstl/baleen/wiki/Using-Third-Party-Components)
 
 ## Development

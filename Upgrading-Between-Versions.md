@@ -10,6 +10,10 @@ You can disable this feature by adding the following to the pipeline configurati
 
     orderer: uk.gov.dstl.baleen.core.pipelines.orderers.NoOpOrderer
 
+## Changes to Annotators
+
+All annotators are now required to implement the `getAction()` method. If you only use the core annotators (i.e. the ones that come bundled with Baleen) then these have already been updated. If you use third party annotators, then you will need to upgrade to use a version compatible with Baleen 2.4.
+
 ## Changes to Jobs
 
 Job configuration files no longer require the top level `job` block. So what was previously:

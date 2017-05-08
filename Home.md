@@ -14,7 +14,9 @@ This wiki is intended as a central repository for information on the use and dev
 * [Configuring Logging](https://github.com/dstl/baleen/wiki/Configuring-Logging)
 * [Ordering Annotators](https://github.com/dstl/baleen/wiki/Ordering-Annotators)
 * [Relationship Extraction](https://github.com/dstl/baleen/wiki/Using-Relationship-Extraction)
-* [Sample Pipeline](https://github.com/dstl/baleen/wiki/Sample-Pipeline)
+* Examples
+  * [Sample Pipeline](https://github.com/dstl/baleen/wiki/Sample-Pipeline)
+  * [Template Pipelines](https://github.com/dstl/baleen/wiki/Template-Pipelines)
 * [Upgrading Between Versions](https://github.com/dstl/baleen/wiki/Upgrading-Between-Versions)
 * [Usage FAQs](https://github.com/dstl/baleen/wiki/Usage-FAQs)
 * [Using Templates](https://github.com/dstl/baleen/wiki/Using-Templates)

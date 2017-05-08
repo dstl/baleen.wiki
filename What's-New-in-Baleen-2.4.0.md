@@ -3,7 +3,7 @@ This document provides details of the release, including any actions required to
 
 ## Annotators
 
-The majority of annotators have been modified to be aware of text blocks. Where text blocks (e.g. a paragraph, a table cell, a heading) are now extracted by collection readers, text block aware annotators will act on each text block in turn to avoid extracting entities that span across multiple text blocks. Where text blocks aren't extracted by collection readers, these annotators will act on the whole document as before. A new annotator to convert structural elements (such as paragraphs) into text blocks was added, but is included in the StructureContentExtractor by default and so not listed below.
+The majority of annotators have been modified to be aware of text blocks. Where text blocks (e.g. a paragraph, a table cell, a heading) are now extracted by collection readers, text block aware annotators will act on each text block in turn to avoid extracting entities that span across multiple text blocks. Where text blocks aren't extracted by collection readers, these annotators will act on the whole document as before. A new annotator to convert structural elements (such as paragraphs) into text blocks was added, but is included in the StructureContentExtractor by default and so not listed below. Template annotators are also omitted as they are covered separately below.
 
 ### New Annotators
 
@@ -25,6 +25,10 @@ The majority of annotators have been modified to be aware of text blocks. Where 
 * **regex.CasRegistryNumber** - Extracts CAS Registry Numbers as Chemical entities
 * **regex.DocumentNumber** - Finds numeric document (and letters, resolutions) numbers and annotates them as a DocumentReference
 * **regex.Hms** - Extracts ships with the prefix HMS (or international variants, e.g. HMCS) from text as a MilitaryPlatform
+* **structural.StructuralEntity** - Extract an entity using a structural query
+* **structural.StructuralRelation** - Extract a relationship using a set of structural queries
+* **structural.TableEntity** - Extract entities from a table using a regular expression to find a the correct column
+* **structural.TableRelation** - Extract relations from a table using regular expressions to find the correct columns
 
 ### Modified Annotators
 

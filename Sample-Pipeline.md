@@ -2,7 +2,7 @@ Below is a sample pipeline configuration including some of the most common annot
 
 This pipeline should be considered a sample only, and it is strongly advised that pipelines are tailored to individual corpora to achieve the best results. This can be done either by manually creating a pipeline configuration, or using the Plankton tool that is built into Baleen.
 
-This pipeline is written for Baleen 2.3.
+This pipeline is written for Baleen 2.4. Be aware that Baleen 2.4 will automatically order the pipeline, and so the order the annotators are listed in below is not the order they will run in.
 
     mongo:
       db: baleen
@@ -18,10 +18,34 @@ This pipeline is written for Baleen 2.3.
       - C:\baleen\data
     
     annotators:
-    - language.OpenNLP
-    - class: misc.DocumentTypeByLocation
-      baseDirectory: C:\baleen\data
+    - cleaners.AddGenderToPerson
+    - cleaners.AddTitleToPerson
+    - cleaners.CleanPunctuation
+    - cleaners.CleanTemporal
+    - cleaners.CollapseLocations
+    - cleaners.CorefBrackets
+    - cleaners.CorefCapitalisationAndApostrophe
+    - cleaners.CurrencyDetection
+    - cleaners.EntityInitials
+    - cleaners.ExpandLocationToDescription
+    - cleaners.MergeAdjacent
+    - cleaners.MergeAdjacentQuantities
+    - cleaners.MergeNationalityIntoEntity
+    - cleaners.NaiveMergeRelations
+    - cleaners.NormalizeOSGB
+    - cleaners.NormalizeTemporal
+    - cleaners.NormalizeWhitespace
+    - cleaners.ReferentToEntity
+    - cleaners.RelationTypeFilter
+    - cleaners.RemoveLowConfidenceEntities
+    - cleaners.RemoveNestedEntities
+    - cleaners.RemoveNestedLocations
+    - cleaners.RemoveOverlappingEntities
+    - cleaners.SplitBrackets
+    - cleaners.Surname
+    - coreference.SieveCoreference
     - gazetteer.Country
+    - gazetteer.File
     - class: gazetteer.Mongo
       type: Buzzword
       collection: buzzwords
@@ -34,16 +58,37 @@ This pipeline is written for Baleen 2.3.
     - class: gazetteer.Mongo
       type: Person
       collection: people
+    - grammatical.NPAtCoordinate
+    - grammatical.NPElement
+    - grammatical.NPLocation
+    - grammatical.NPOrganisation
+    - grammatical.NPTitleEntity
+    - grammatical.QuantityNPEntity
+    - grammatical.TOLocationEntity
+    - language.OpenNLP
+    - class: misc.DocumentTypeByLocation
+      baseDirectory: C:\baleen\data
+    - misc.GenericMilitaryPlatform
+    - misc.GenericVehicle
+    - misc.GenericWeapon
+    - misc.MentionedAgain
+    - misc.NationalityToLocation
+    - misc.OrganisationPersonRole
+    - misc.People
+    - misc.Pronouns
     - regex.Area
     - regex.BritishArmyUnits
     - regex.Callsign
+    - regex.CasRegistryNumber
     - regex.Date
     - regex.DateTime
     - regex.Distance
+    - regex.DocumentNumber
     - regex.Dtg
     - regex.Email
     - regex.FlightNumber
     - regex.Frequency
+    - regex.Hms
     - regex.IpV4
     - regex.LatLon
     - regex.Mgrs
@@ -52,39 +97,28 @@ This pipeline is written for Baleen 2.3.
     - regex.Osgb
     - regex.Postcode
     - regex.RelativeDate
+    - regex.SocialMediaUsername
     - regex.TaskForce
     - regex.Telephone
     - regex.Time
     - regex.TimeQuantity
+    - regex.USTelephone
     - regex.UnqualifiedDate
     - regex.Url
     - regex.Volume
     - regex.Weight
-    - class: stats.OpenNLP
-      model: models/en-ner-location.bin
-      type: Location
-    - class: stats.OpenNLP
-      model: models/en-ner-organization.bin
-      type: Organisation
-    - class: stats.OpenNLP
-      model: models/en-ner-person.bin
-      type: Person
-    - cleaners.MergeAdjacentQuantities
-    - grammatical.NPTitleEntity
-    - grammatical.QuantityNPEntity
-    - grammatical.TOLocationEntity
-    - cleaners.EntityInitials
-    - cleaners.SplitBrackets
-    - cleaners.RemoveLowConfidenceEntities
-    - cleaners.RemoveNestedEntities
-    - cleaners.RemoveNestedLocations
-    - cleaners.NormalizeWhitespace
-    - cleaners.CleanPunctuation
-    - cleaners.CleanTemporal
-    - cleaners.AddGenderToPerson
-    - cleaners.AddTitleToPerson
-    - cleaners.CorefCapitalisationAndApostrophe
-    - cleaners.CorefLocationCoordinate
+    - class: relations.NPVNP
+      onlyExisting: true
+    - stats.DocumentLanguage
+	- class: stats.OpenNLP
+	  model: models/en-ner-location.bin
+	  type: Location
+	- class: stats.OpenNLP
+	  model: models/en-ner-organization.bin
+	  type: Organisation
+	- class: stats.OpenNLP
+	  model: models/en-ner-person.bin
+	  type: Person
     
     consumers:
     - Mongo

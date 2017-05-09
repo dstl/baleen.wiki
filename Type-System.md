@@ -1,4 +1,4 @@
-Baleen uses the UIMA concept of a type system to categorize extracted entities. By default, the following types are supported.
+Baleen uses the UIMA concept of a type system to categorize extracted entities. By default, the following entity types are supported. Other types are available to capture structural information, metadata, relationships and events.
 
 # Version 2.4 and later
 

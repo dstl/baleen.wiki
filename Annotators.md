@@ -4,26 +4,30 @@ Full documentation of all Baleen components is available in the Baleen Javadoc.
 
 # Cleaners
 
-* AddTimeSpans
+* AddGenderToPerson
 * AddTitleToPerson
 * Blacklist
-* CleanDates
 * CleanPunctuation
+* CleanTemporal
+* CollapseLocations
 * CurrencyDetection
+* EntityInitials
+* ExpandLocationToDescription
 * MergeAdjacent
 * MergeAdjacentQuantities
+* MergeNationalityIntoEntity
 * NaiveMergeRelations
-* NormalizeDates
 * NormalizeOSGB
-* NormalizeTimes
+* NormalizeTemporal
 * NormalizeWhitespace
 * ReferentToEntity
 * RelationTypeFilter
 * RemoveLowConfidenceEntities
-* RemoveNestedDateTimes
 * RemoveNestedEntities
 * RemoveNestedLocations
 * RemoveOverlappingEntities
+* SplitBrackets
+* Surname
 
 # Coreference
 
@@ -43,9 +47,19 @@ Some of these are currently appear as cleaners in the code.
 
 # Grammatical
 
+* NPAtCoordinate
+* NPElement
+* NPLocation
+* NPOrganisation
 * NPTitleEntity
 * QuantityNPEntity
 * TOLocationEntity
+
+# Interactions and Patterns
+
+* AssignTypeToInteraction
+* PatternExtractor
+* RemoveInteractionInEntities
 
 # Language
 
@@ -56,12 +70,20 @@ Some of these are currently appear as cleaners in the code.
 
 # Miscellaneous
 
+* AddSourceToMetadata
 * CommonKeywords
+* DocumentTypeByFilename
 * DocumentTypeByLocation
 * DocumentTypeByParameter
 * FullDocument
+* GenericMilitaryPlatform
+* GenericVehicle
+* GenericWeapon
 * MentionedAgain
 * NationalityToLocation
+* OrganisationPersonRole
+* People
+* Pronouns
 * RakeKeywords
 
 # Regular Expressions
@@ -69,14 +91,17 @@ Some of these are currently appear as cleaners in the code.
 * Area
 * BritishArmyUnits
 * Callsign
+* CasRegistryNumber
 * Custom
 * Date
 * DateTime
 * Distance
+* DocumentNumber
 * Dtg
 * Email
 * FlightNumber
 * Frequency
+* Hms
 * IpV4
 * LatLon
 * Mgrs
@@ -84,22 +109,21 @@ Some of these are currently appear as cleaners in the code.
 * Nationality
 * Osgb
 * Postcode
+* RelativeDate
 * SocialMediaUsername
 * TaskForce
 * Telephone
 * Time
 * TimeQuantity
 * USTelephone
+* UnqualifiedDate
 * Url
 * Volume
 * Weight
 
-# Relationships
+# Relations
 
-* AssignTypeToInteraction
 * NPVNP
-* PatternExtractor
-* RemoveInteractionInEntities
 * SimpleInteraction
 * UbmreConstituent
 * UbmreDependency
@@ -109,3 +133,19 @@ Some of these are currently appear as cleaners in the code.
 * DocumentLanguage
 * DocumentType
 * OpenNLP
+
+# Structural
+
+* StructuralEntity
+* StructuralRelation
+* TableEntity
+* TableRelation
+
+# Templates
+
+* TemplateAnnotator
+* TemplateFieldDefinitionAnnotator
+* TemplateFieldJoiningAnnotator
+* TemplateFieldToEntityAnnotator
+* TemplateRecordDefinitionAnnotator
+* TemplateValidator

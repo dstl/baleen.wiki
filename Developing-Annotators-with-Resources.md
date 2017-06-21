@@ -1,7 +1,17 @@
 Annotators are the Baleen components that extract information and entities from content being passed through the pipeline. Shared resources are Baleen components that provide access to a resource, for example a file or a database, in a manner such that multiple annotators can make use of it efficiently. This avoids loading data into memory multiple times or setting up multiple connections to databases, for example.
 
 We will look at developing a gazetteer annotator to annotate countries using the SharedCountryResource. The SharedCountryResource provides access to a preloaded database of countries that includes GeoJSON, Demonyms, etc.
-			
+
+# Configuring Dependencies
+
+As we are developing a new annotator, we need to ensure we have a dependency on the _baleen-annotators_ module, as this will provide many of the base and utility classes that we will use as well as access to other common dependencies. To do this, we need to add the following to our POM file:
+
+    <dependency>
+        <groupId>uk.gov.dstl.baleen</groupId>
+        <artifactId>baleen-annotators</artifactId>
+        <version>2.4.0</version>
+    </dependency>
+		
 # Creating the Class
 
 To start with, let's create a new Java class called `Country` which extends `AbstractAhoCorasickAnnotator`. The `AbstractAhoCorasickAnnotator` class provides most of the functionality for us, and we just need to provide code to configure the gazetteer. We will create it in the `uk.gov.dstl.baleen.annotators.guides` package to keep it separate from existing annotators. The final annotator we have produced will be identical to the `Country` annotator in the `uk.gov.dstl.baleen.annotators.gazetteer` package.

@@ -1,6 +1,16 @@
 Collection readers are the first component in a Baleen pipeline, and responsible for finding data to process. Generally, they will then pass this data to a content extractor to convert it into plain text, before passing this text onwards to the Annotator stage of the pipeline.
 			
 In this guide, we will be developing a collection reader to read files in a directory. For the purposes of this guide, we will not worry about changes to the folder or recursion; for examples of how this would work see the source code for `FolderReader`.
+
+# Configuring Dependencies
+
+As we are developing a new collection reader, we need to ensure we have a dependency on the _baleen-collectionreaders_ module, as this will provide many of the base and utility classes that we will use as well as access to other common dependencies. To do this, we need to add the following to our POM file:
+
+    <dependency>
+        <groupId>uk.gov.dstl.baleen</groupId>
+        <artifactId>baleen-collectionreaders</artifactId>
+        <version>2.4.0</version>
+    </dependency>
 			
 # Creating the Class
 

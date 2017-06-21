@@ -20,7 +20,7 @@ If you already have a dependency on some other modules from Baleen, such as _bal
 
 In UIMA, the definition of a type is done using the Type System Descriptor. This is an XML file which defines the types used by UIMA (and therefore by Baleen). There are tools available for Eclipse to help create these XML files. However, you may find the tools don't work well with the Maven build system and that you need to manually create the XML files.
 
-For our Role type, the type system descriptor - which should be placed in the _src/main/resources_ directory - is as follows:
+For our Role type, the type system descriptor is as follows. It **must** be placed in _src/main/resources/types_ and the file name must end with '_type_system.xml' (e.g. expanded_type_system.xml).
 
     <?xml version="1.0" encoding="UTF-8" ?>
     <typeSystemDescription xmlns="http://uima.apache.org/resourceSpecifier">

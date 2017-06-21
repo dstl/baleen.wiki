@@ -55,6 +55,26 @@ If you are unable to use this tool (e.g. because of the Maven/Eclipse/UIMA integ
 
 Once you have created your additional types, they can be packaged into a JAR file for use by Baleen using the Maven command: `mvn package`. This will produce a JAR file which can then be included on the classpath when running Baleen. For example:
 
-    java -classpath baleen-2.4.0.jar;extended-typesystem.jar uk.gov.dstl.baleen.runner.Baleen config.yml
+    java -classpath baleen-2.4.0.jar;expanded-type-system.jar uk.gov.dstl.baleen.runner.Baleen config.yml
 
 You can check that the new type has been picked up using the REST API to list all available types: http://localhost:6413/api/1/types
+
+# Using the new Type
+
+The new type can be used in annotators in the same way that existing types can be, so long as the module containing the type is included in your Maven dependencies (at build time) and available on the class path (at run time). For example, here is a simple annotator that would use the Role type we defined above:
+
+    public class Roles extends AbstractRegexAnnotator<Role>{
+        public Roles(){
+            super("president|prime minister", false, 1.0);
+        }
+
+        @Override
+        protected Role create(JCas jCas, Matcher matcher){
+            return new Role(jCas);
+        }
+
+        @Override
+        public AnalysisEngineAction getAction(){
+            return new AnalysisEngineAction(Collections.emptySet(), ImmutableSet.of(Role.class));
+        }
+    }

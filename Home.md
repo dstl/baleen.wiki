@@ -31,6 +31,7 @@ This wiki is intended as a central repository for information on the use and dev
 * [Developing Regex Annotators](https://github.com/dstl/baleen/wiki/Developing-Regex-Annotators)
 * [Developing Shared Resources](https://github.com/dstl/baleen/wiki/Developing-Shared-Resources)
 * [Developing with Configuration Parameters](https://github.com/dstl/baleen/wiki/Developing-with-Configuration-Parameters)
+* [Expanding the Type System](https://github.com/dstl/baleen/wiki/Expanding-the-Type-System)
 * [Embedding Baleen](https://github.com/dstl/baleen/wiki/Embedding-Baleen)
 * [Future Direction](https://github.com/dstl/baleen/wiki/Future-Direction)
 * [Wishlist](https://github.com/dstl/baleen/wiki/Wishlist)

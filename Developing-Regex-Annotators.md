@@ -1,6 +1,16 @@
 This guide will walk you through the development of a regular expression, or regex, annotator in Baleen. Annotators are the Baleen components that extract information and entities from content being passed through the pipeline. Regular expressions are a way of expressing a pattern that might appear in text. For example, we wouldn't be able to list every possible e-mail address but we are able to describe a pattern that would represent all e-mail addresses.
 
 We will be developing a regex annotator to annotate all *.com* e-mail addresses. That is, any e-mail address that ends in .com will be annotated as a `CommsIdentifier`.
+
+# Configuring Dependencies
+
+As we are developing a new annotator, we need to ensure we have a dependency on the _baleen-annotators_ module, as this will provide many of the base and utility classes that we will use as well as access to other common dependencies. To do this, we need to add the following to our POM file:
+
+    <dependency>
+        <groupId>uk.gov.dstl.baleen</groupId>
+        <artifactId>baleen-annotators</artifactId>
+        <version>2.4.0</version>
+    </dependency>
 			
 # Creating the Class
 To start with, let's create a new Java class called `ComEmail` which extends `AbstractRegexAnnotator`. The `AbstractRegexAnnotator` class provides most of the functionality for us, and we just need to provide a small amount of code to specify what the regular expression is,

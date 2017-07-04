@@ -76,7 +76,7 @@ This may be useful if you need to set annotation properties based on some logic 
 @Override
 protected CommsIdentifier create(JCas jCas, Matcher matcher) {
 	CommsIdentifier ci = new CommsIdentifier(jCas);
-	ci.setIdentifierType("email");
+	ci.setSubType("email");
 	return ci;
 }
 </pre>

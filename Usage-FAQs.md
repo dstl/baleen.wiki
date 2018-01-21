@@ -4,3 +4,6 @@ Unfortunately, Swagger – the REST API UI we use – doesn’t support submitti
 
 ## The OpenNLP annotators aren’t extracting anything?
 When using the OpenNLP annotators, make sure you are also including `language.OpenNLP` in the pipeline (see [Using OpenNLP with Baleen](https://github.com/dstl/baleen/wiki/Using-OpenNLP-with-Baleen)).
+
+## Why can't I view JavaDoc?
+If you built baleen from source (using (for example) `mvn clean install`) then you may not have packaged the java-doc into the aggregate-jar. [follow the directions here to do this](https://github.com/dstl/baleen/wiki/Building-Javadoc).

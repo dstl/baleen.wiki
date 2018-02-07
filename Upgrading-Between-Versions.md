@@ -81,4 +81,4 @@ The following components have now been added to the standard Baleen build, and y
 
 The following components have been improved, and may now have additional functionality that you wish to use.
 * All gazetteers now support the subtype parameter, allowing you to assign subtype information to any entity from a gazetteer
-* `MoveSource` (Consumer) - source files can now optionally be moved to folders based on the document type
+* `MoveSource` (Consumer) - source files can now be optionally moved to folders based on the document type

@@ -21,7 +21,7 @@ The following graph based consumers have been implemented:
 See [Baleen graph and RDF examples](https://github.com/dstl/baleen/wiki/Baleen-graph-and-RDF-examples) for a more detailed description and examples.
 
 # Resource Description Framework (RDF)
-* file.Rdf
+
 Baleen's output data can be output using a simple OWL schema based on the Document and Entity graph structures defined above using the `file.Rdf` or `file.RdfEntityGraph` consumers as follows.
 
 <pre>

@@ -76,7 +76,7 @@ See the following pages for further information on the new functionality as well
 * [Knowledge Representation](https://github.com/dstl/baleen/wiki/Baleen-knowledge)
 * [Relation Extraction](https://github.com/dstl/baleen/wiki/Baleen-relation-extraction)
 * [Document Triage](https://github.com/dstl/baleen/wiki/Baleen-triage)
-* [Entity Linking](https://github.com/dstl/baleen/wiki/Baleen-crossdoc-coref)
+* [Entity Linking](https://github.com/dstl/baleen/wiki/Baleen-Entity-Linking)
 * [Event Extraction](https://github.com/dstl/baleen/wiki/Baleen-events)
 
 Many of the examples are drawn with thanks from [Committed Software's Baleen Examples project](https://github.com/commitd/baleen-examples).

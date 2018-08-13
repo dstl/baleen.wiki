@@ -1,4 +1,4 @@
-The following example pipelines demonstrate how to use each of the transports to scale a Baleen process. A more detailed introduction can be found in [Baleen scaling](https://github.com/dstl/baleen/wiki/Baleen-scaling). It is assumed that the reader is familiar with setting up simple Baleen pipelines and so little explanation is given here regarding the basics of collection readers, annotators and consumers.
+The following example pipelines demonstrate how to use each of the transports to scale a Baleen process. A more detailed introduction can be found in [Baleen scaling](https://github.com/dstl/baleen/wiki/scaling). It is assumed that the reader is familiar with setting up simple Baleen pipelines and so little explanation is given here regarding the basics of collection readers, annotators and consumers.
 
 The configuration for each transport assumes the default (for example if working with the Docker examples at the foot of this page) but will likely need to be changed real applications.
 

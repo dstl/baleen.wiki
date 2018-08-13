@@ -63,4 +63,4 @@ Pipelines:
   file: ./reader.yml
 </pre>
 
-Further examples of how to use the scaling transports can be found [here](https://github.com/dstl/baleen/wiki/Baleen-scaling-examples).
+Further examples of how to use the scaling transports can be found [here](https://github.com/dstl/baleen/wiki/scaling-examples).

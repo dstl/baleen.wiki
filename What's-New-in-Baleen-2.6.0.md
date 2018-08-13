@@ -72,11 +72,11 @@ Baleen 2.6.0-SNAPSHOT contains new functionality which provides:
 There are also a number of bug fixes and improvements to previous versions.
 
 See the following pages for further information on the new functionality as well as examples configuration and pipeline files:
-* [Scaling](https://github.com/dstl/baleen/wiki/Baleen-scaling)
-* [Knowledge Representation](https://github.com/dstl/baleen/wiki/Baleen-knowledge-representation)
-* [Relation Extraction](https://github.com/dstl/baleen/wiki/Baleen-relation-extraction)
-* [Document Triage](https://github.com/dstl/baleen/wiki/Baleen-triage)
-* [Entity Linking](https://github.com/dstl/baleen/wiki/Baleen-Entity-Linking)
-* [Event Extraction](https://github.com/dstl/baleen/wiki/Baleen-events)
+* [Scaling](https://github.com/dstl/baleen/wiki/scaling)
+* [Knowledge Representation](https://github.com/dstl/baleen/wiki/knowledge-representation)
+* [Relation Extraction](https://github.com/dstl/baleen/wiki/relation-extraction)
+* [Document Triage](https://github.com/dstl/baleen/wiki/triage)
+* [Entity Linking](https://github.com/dstl/baleen/wiki/entity-Linking)
+* [Event Extraction](https://github.com/dstl/baleen/wiki/events)
 
 Many of the examples are drawn with thanks from [Committed Software's Baleen Examples project](https://github.com/commitd/baleen-examples).

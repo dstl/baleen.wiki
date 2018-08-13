@@ -18,7 +18,7 @@ The following graph based consumers have been implemented:
 * `Neo4JDocumentGraphConsumer` and `Neo4JEntityGraphConsumer` - to write to Neo4j using the Bolt protocol (https://boltprotocol.org/.
 * `DocumentGraphConsumer` and `EntityGraphConsumer` - to write to Tinkerpop supported graph databases. See https://github.com/mohataher/awesome-tinkerpop for a list of supported graph databases. The required graph driver may need to be added to the classpath.
 
-See [Baleen graph and RDF examples](https://github.com/dstl/baleen/wiki/Baleen-graph-and-RDF-examples) for a more detailed description and examples.
+See [Baleen graph and RDF examples](https://github.com/dstl/baleen/wiki/graph-and-RDF-examples) for a more detailed description and examples.
 
 # Resource Description Framework (RDF)
 
@@ -53,4 +53,4 @@ consumers:
   store: http://localhost:3030/baleen/data
 </pre>
 
-See [Baleen graph and RDF examples](https://github.com/dstl/baleen/wiki/Baleen-graph-and-RDF-examples) for a more detailed example of output to Fuseki.
+See [Baleen graph and RDF examples](https://github.com/dstl/baleen/wiki/graph-and-RDF-examples) for a more detailed example of output to Fuseki.

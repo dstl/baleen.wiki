@@ -47,7 +47,7 @@ This wiki is intended as a central repository for information on the use and dev
 * [Type System](https://github.com/dstl/baleen/wiki/Type-System)
 * What's New
   * [Baleen 2.4.0](https://github.com/dstl/baleen/wiki/What's-New-in-Baleen-2.4.0)
-  * [Baleen 2.6.0 - coming soon](https://github.com/dstl/baleen/wiki/What's-New-in-Baleen-2.6.0)
+  * [Baleen 2.6.0](https://github.com/dstl/baleen/wiki/What's-New-in-Baleen-2.6.0)
 
 ## Resources
 

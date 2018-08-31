@@ -1,4 +1,4 @@
-Baleen version 2.6.0 is scheduled for release in August 2018.
+Baleen version 2.6.0 is was released in August 2018.
 
 The major new functionality provided in Baleen 2.5.0-SNAPSHOT and 2.6.0-SNAPSHOT is outlined below and has been consolidated into the release of version 2.6.0. Note that version 2.5.0 was not formally released and has been skipped in the numbering to reflect the commit history of the project.
 

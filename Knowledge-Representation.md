@@ -3,6 +3,17 @@ A number of new consumers have been developed for Baleen 2.6.
 # Analysis consumers
 `analysis.elsticsearch` and `analysis.mongo` have been created to allow simplified analytical queries to Baleen output in the retrospective databases. Additionally these consumers are designed for use with the [Jonah](https://github.com/commitd/jonah) visualisation tool.
 
+These databases can be run from docker with the following commands:
+### Mongo
+
+```
+docker run -d -p 27017:27017 mongo:3
+```
+
+```
+docker run -d -p 9200:9200 -p 9300:9300 -e "http.host=0.0.0.0" -e "transport.host=0.0.0.0" -e "xpack.security.enabled=false" -e "discovery.type=single-node" -e "ES_JAVA_OPTS=-Xms750m -Xmx750m" docker.elastic.co/elasticsearch/elasticsearch:5.6.8 
+```
+
 # Elasticsearch consumers
 In addition to the existing Elasticearch consumers new consumers have been created for temporal and geographic searching, namely `LocationElasticsearch` and `TemporalElasticsearch`. 
 

@@ -4,8 +4,6 @@ A number of new consumers have been developed for Baleen 2.6.
 `analysis.elsticsearch` and `analysis.mongo` have been created to allow simplified analytical queries to Baleen output in the retrospective databases. Additionally these consumers are designed for use with the [Jonah](https://github.com/commitd/jonah) visualisation tool.
 
 These databases can be run from docker with the following commands:
-### Mongo
-
 ```
 docker run -d -p 27017:27017 mongo:3
 ```

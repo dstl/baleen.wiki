@@ -48,6 +48,7 @@ This wiki is intended as a central repository for information on the use and dev
 * What's New
   * [Baleen 2.4.0](https://github.com/dstl/baleen/wiki/What's-New-in-Baleen-2.4.0)
   * [Baleen 2.6.0](https://github.com/dstl/baleen/wiki/What's-New-in-Baleen-2.6.0)
+  * [Baleen 2.7.0](https://github.com/dstl/baleen/wiki/What's-New-in-Baleen-2.7.0)
 
 ## Resources
 

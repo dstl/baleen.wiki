@@ -219,3 +219,5 @@ public class SimpleFolderReader extends BaleenCollectionReader {
 </pre>
 
 Now you've built your collection reader and want to include it in Baleen, all you need to do is ensure that your class is on the classpath, and then in your pipeline configuration include your class in the pipeline ensuring that you specify the full package and classname.
+
+This collection reader will use the default content extractor to ingest the data from each file. This can be configured within the pipeline if a different content extractor should be used.

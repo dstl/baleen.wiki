@@ -1,7 +1,7 @@
-# Note
+### Note
 Since Baleen 2.7.0 it is not necessary to handle content extractors within individual collection readers. As such the example below is not compatible with Baleen from 2.7.0 but is preserved here for record. See [Developing Collection Readers](https://github.com/dstl/baleen/wiki/Developing-Collection-Readers) for up to date documentation.
 
-# Deprecated in 2.7.0
+# Developing Collection Readers for Baleen 2.6 and earlier
 Collection readers are the first component in a Baleen pipeline, and responsible for finding data to process. Generally, they will then pass this data to a content extractor to convert it into plain text, before passing this text onwards to the Annotator stage of the pipeline.
 			
 In this guide, we will be developing a collection reader to read files in a directory. For the purposes of this guide, we will not worry about changes to the folder or recursion; for examples of how this would work see the source code for `FolderReader`.

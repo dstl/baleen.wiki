@@ -1,3 +1,9 @@
+# Upgrading 2.6.0 to 2.7.0
+
+Refer to [What's New in Baleen 2.7.0](https://github.com/dstl/baleen/wiki/What's-New-in-Baleen-2.7.0) for a detailed description of what's new in Baleen 2.7.0.
+
+In particular, review the section on Content Extractors for information on how to upgrade to Baleen 2.7.0.
+
 # Upgrading 2.3.0 to 2.4.0
 
 For a full list of changes in Baleen 2.4.0, see [What's New in Baleen 2.4.0](https://github.com/dstl/baleen/wiki/What's-New-in-Baleen-2.4.0).

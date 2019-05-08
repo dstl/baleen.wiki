@@ -1,16 +1,13 @@
-Baleen 2.7.0 is currently under development. It has not been released but the SNAPSHOT version may be built from the latest committed source code.
+Baleen 2.7.0 was released on 8th May 2019. The [release notes for v2.7.0](https://github.com/dstl/baleen/releases/tag/v2.7.0) lists all the changes in this release, but this page contains additional examples and information of significant changes.
 
-## Summary of new functionality
-In addition to bug fixes and general improvements the following major functionality changes have been implemented.
-
-### Content Extractors are now first class Baleen objects
+## Content Extractors are now first class Baleen objects
 This enables content extractors to use Baleen Resources, which was not previously possible. 
 
 **This is a potentially breaking change for third party collection readers which specifically depend of a content extractor**
 
 The yaml pipeline syntax has also changed but in this case backwards compatibility has been maintained, so existing pipeline yaml files should still be valid. For example the following two yaml files are equivalent and valid 
 
-#### New syntax 
+### New syntax 
 ```
 collectionreader:
   class: FolderReader
@@ -18,7 +15,7 @@ collectionreader:
   
 contentextractor: TikaContentExtractor
 ```
-#### Old syntax
+### Old syntax
 ```
 collectionreader:
   class: FolderReader
@@ -31,7 +28,7 @@ contentextractor:
   class: CsvContentExtractor
   contentColumn: 2
 ```
-### Extension of yaml "include" functionality
+## Extension of yaml "include" functionality
 Baleen 2.6.0 introduced the ability to include common sets of pipeline entities within a nested yaml file, for example the following yaml file would include a list of annotators
 ```
 annotators:

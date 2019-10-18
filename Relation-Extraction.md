@@ -201,7 +201,7 @@ annotators:
      
 # ReNoun Seed Fact Extraction
 - class: renoun.ReNounSeedGenerator
-  ouputCollection: seedPatterns
+  outputCollection: seedPatterns
  
 # Save relations to Mongo
 consumers:
@@ -248,6 +248,7 @@ annotators:
 
 # ReNoun Seed Fact Extraction
 - class: renoun.ReNounGeneratedSeedsRelationshipAnnotator
+  collection: seedPatterns
 #  attributesFile: attributes.txt 
 
  
@@ -289,6 +290,7 @@ annotators:
 
 # ReNoun Seed Fact Extraction
 - class: renoun.ReNounDefaultSeedsRelationshipAnnotator
+  collection: seedPatterns
 #  attributesFile: attributes.txt 
 
  

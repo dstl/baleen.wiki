@@ -201,7 +201,7 @@ annotators:
      
 # ReNoun Seed Fact Extraction
 - class: renoun.ReNounSeedGenerator
-  outputCollection: seedPatterns
+  ouputCollection: seedPatterns
  
 # Save relations to Mongo
 consumers:
